@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>002 Failed Add Product To Basket</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a68cdfaf-2695-441e-a9d6-7ad7fa7065dc</testCaseGuid>
+</TestCaseEntity>

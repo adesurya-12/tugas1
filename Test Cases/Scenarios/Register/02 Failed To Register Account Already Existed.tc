@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>02 Failed To Register Account Already Existed</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d044a32d-4d17-4060-b5dc-182429a82bfd</testCaseGuid>
+</TestCaseEntity>

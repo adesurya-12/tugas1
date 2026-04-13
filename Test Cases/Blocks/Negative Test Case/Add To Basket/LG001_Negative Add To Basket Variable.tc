@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LG001_Negative Add To Basket Variable</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>de2baf36-a8fe-4b46-9111-e38ccedc37d1</testCaseGuid>
+</TestCaseEntity>

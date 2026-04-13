@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LG001_Negative Register Variable Account Exist</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9e44e676-2fec-4e9b-9416-80bd8bd9538b</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>71ce1b33-7ca7-4665-95f3-27b10bcf8cea</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0f22fac2-e2b7-48dd-9d4e-08f645d0276c</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b71606d5-8690-4da2-a087-05353018575f</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Utun12@gmail.com'</defaultValue>
+      <description></description>
+      <id>71ce1b33-7ca7-4665-95f3-27b10bcf8cea</id>
+      <masked>false</masked>
+      <name>Email_Input</name>
+   </variable>
+   <variable>
+      <defaultValue>'UJCI+RZgteDDfrMIwquzEQ=='</defaultValue>
+      <description></description>
+      <id>0f22fac2-e2b7-48dd-9d4e-08f645d0276c</id>
+      <masked>false</masked>
+      <name>Pass_Input</name>
+   </variable>
+   <variable>
+      <defaultValue>'Error: An account is already registered with your email address. Please login.'</defaultValue>
+      <description></description>
+      <id>b71606d5-8690-4da2-a087-05353018575f</id>
+      <masked>false</masked>
+      <name>Error_Msg</name>
+   </variable>
+</TestCaseEntity>
